@@ -43,9 +43,9 @@ I want you to review this codebase thoroughly and provide a structured engineeri
 ### Actionable Improvements
 Provide a prioritized list of issues:
 
-- 🔴 Critical (must fix)
-- 🟠 Important (should fix)
-- 🟡 Nice to have
+- Critical (must fix)
+- Important (should fix)
+- Nice to have
 
 ### Refactoring Suggestions
 - If appropriate, show example refactors (before/after snippets)

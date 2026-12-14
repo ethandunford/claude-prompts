@@ -10,9 +10,19 @@ All conclusions must be strictly based on the actual repository state, ticket hi
 
 Each review must be **exported into a single persistent markdown file**:
 
-### Mandatory First Step
+```text
+daily-reviews/technical-review.md
+```
 
-Before doing anything else, read, if the file doesn't exist create it :
+Create the `daily-reviews` folder and the file if they don't exist.
+
+Follow the daily review rules and per-entry structure in `project-review-template.md`: add one timestamped entry per day, append it to the file, and never overwrite previous entries.
+
+---
+
+## Mandatory First Step
+
+Before doing anything else, read the following file. If it doesn't exist, create it first:
 
 ```text
 docs/project-audit.md
@@ -123,3 +133,15 @@ For each ticket include:
 ## Exclusions
 
 Explicitly ignore the following tickets:
+
+[INSERT EXCLUDED TICKET IDS HERE]
+
+Excluded tickets must not:
+
+- Be included in the review findings
+- Be considered for ticket closure
+- Influence roadmap progress calculations
+- Appear in today's prioritised work queue
+- Trigger additional investigation or implementation work
+
+Do not modify their status or make changes to them.

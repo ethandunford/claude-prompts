@@ -74,10 +74,17 @@ Description of work completed.
 
 Identify and complete all GitHub issues labelled:
 
+```text
+{{ISSUE_LABEL}}
+```
+
+Treat these issues as a single coordinated epic, tracked by:
+
+```text
+{{EPIC_ISSUE_URL}}
+```
 
 Create all work under one epic branch.
-
-https://github.com/ethandunford/workedout/issues/335
 
 ---
 
